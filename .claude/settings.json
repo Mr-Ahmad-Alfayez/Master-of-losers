@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python Tools/ue_remote.py:*)",
+      "Bash(python3 Tools/ue_remote.py:*)",
+      "Bash(git lfs:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ]
+  }
+}

@@ -1,5 +1,33 @@
-# Object file
-*.o
+# Unreal Engine generated folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Platforms/*/Binaries/
+Platforms/*/Build/
+Platforms/*/Intermediate/
 
-# Ada Library Information
-*.ali
+# Generated project files
+*.sln
+*.suo
+*.xcodeproj/
+*.xcworkspace/
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.opensdf
+*.sdf
+
+# Autosaves and local editor state
+*.autosave
+*_BuiltData.uasset
+
+# Python tooling
+__pycache__/
+*.pyc
+
+# OS noise
+.DS_Store
+Thumbs.db
